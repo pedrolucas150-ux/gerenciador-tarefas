@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Minhas Tarefas</h1>
+            <p>Organize seu dia de forma eficiente</p>
+        </header>
+
+        <main>
+            <section class="adicionar-tarefa">
+                <form id="form-tarefa">
+                    <input type="text" id="input-tarefa" placeholder="Digite uma nova tarefa..." required>
+                    <button type="submit">Adicionar</button>
+                </form>
+            </section>
+
+            <section class="filtros">
+                <button class="filtro-btn ativo" data-filtro="todas">Todas</button>
+                <button class="filtro-btn" data-filtro="pendentes">Pendentes</button>
+                <button class="filtro-btn" data-filtro="concluidas">Concluídas</button>
+            </section>
+
+            <section class="lista-tarefas">
+                <ul id="lista-tarefas"></ul>
+            </section>
+
+            <section class="estatisticas">
+                <div class="estatistica">
+                    <span id="total-tarefas">0</span>
+                    <span>Total</span>
+                </div>
+                <div class="estatistica">
+                    <span id="tarefas-pendentes">0</span>
+                    <span>Pendentes</span>
+                </div>
+                <div class="estatistica">
+                    <span id="tarefas-concluidas">0</span>
+                    <span>Concluídas</span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>     
